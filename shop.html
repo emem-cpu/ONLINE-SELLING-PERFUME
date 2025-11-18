@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Selling Perfume - Shop</title>
+    <style>
+        body {
+            background-image: url('Background.png');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+            color: #eee;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            background: rgba(240, 92, 178, 0.856);
+            padding: 2em 0;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #f4f5f6;
+            margin-bottom: 0.5em;
+        }
+
+        nav {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.575);
+            padding: 1em 0;
+        }
+
+        nav a {
+            color: #eee;
+            text-decoration: none;
+            padding: 0 1em;
+            font-size: 1.1em;
+        }
+
+        main {
+            flex: 1;
+            padding: 2em;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .product {
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 8px;
+            padding: 2em;
+            margin: 1em;
+            width: 300px;
+            text-align: center;
+        }
+
+        .product img {
+            max-width: 150px;
+            margin-bottom: 1em;
+            border-radius: 5px;
+        }
+
+        .product h3 {
+            color: #fff;
+            margin-bottom: 0.5em;
+        }
+
+        .product p {
+            margin-bottom: 1em;
+        }
+
+        .product .price {
+            font-weight: bold;
+            color: #ffcc80;
+        }
+
+        .product .quantity {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 1em;
+        }
+
+        .product .quantity label {
+            margin-right: 0.5em;
+        }
+
+        .product .quantity input {
+            width: 50px;
+            padding: 5px;
+            border-radius: 3px;
+            border: 1px solid #ccc;
+            color: black;
+        }
+
+        .product button {
+            background-color: #ff80d5;
+            color: #333;
+            padding: 0.5em 1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .product button:hover {
+            background-color: #f0b27a;
+        }
+
+        footer {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 1em 0;
+            color: #ccc;
+        }
+    </style>
+    <script>
+        function addToCart(productName, price, quantityId) {
+            let quantity = document.getElementById(quantityId).value;
+            alert(`Added ${quantity} of ${productName} to cart. Price: ${price} each.`);
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Online Selling Perfume</h1>
+    </header>
+
+    <nav>
+        <a href="perfume.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about us.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <div class="product">
+            <img src="Lissio.png" alt="Perfume 1">
+            <h3>Lissio</h3>
+            <p>A delicate floral scent.</p>
+            <p class="price">₱750.00 / 50ml</p>
+            <div class="quantity">
+                <label for="qty1">Qty:</label>
+                <input type="number" id="qty1" name="qty1" value="1" min="1">
+            </div>
+            <button onclick="addToCart('Lissio', '₱750.00', 'qty1')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="Hau Brall.png" alt="Perfume 2">
+            <h3>Hau Brall</h3>
+            <p>Fresh and invigorating aroma.</p>
+            <p class="price">₱765.00 / 50ml</p>
+            <div class="quantity">
+                <label for="qty2">Qty:</label>
+                <input type="number" id="qty2" name="qty2" value="1" min="1">
+            </div>
+            <button onclick="addToCart('Hau Brall', '₱765.00', 'qty2')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="Branes.png" alt="Perfume 3">
+            <h3>Branes</h3>
+            <p>Warm and sensual fragrance.</p>
+            <p class="price">₱545.00 / 50ml</p>
+            <div class="quantity">
+                <label for="qty3">Qty:</label>
+                <input type="number" id="qty3" name="qty3" value="1" min="1">
+            </div>
+            <button onclick="addToCart('Branes', '₱545.00', 'qty3')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="Chanel.png" alt="Perfume 4">
+            <h3>Branes</h3>
+            <p>Warm and sensual fragrance.</p>
+            <p class="price">₱645.00 / 50ml</p>
+            <div class="quantity">
+                <label for="qty4">Qty:</label>
+                <input type="number" id="qty4" name="qty4" value="1" min="1">
+            </div>
+            <button onclick="addToCart('Chanel', '₱645.00', 'qty4')">Add to Cart</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Online Selling Perfume</p>
+    </footer>
+</body>
+</html>
